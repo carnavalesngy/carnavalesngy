@@ -48,7 +48,7 @@ export function Login({ onLogin }: LoginProps) {
       <div className="w-full max-w-sm space-y-6 rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 shadow-2xl">
         <div className="flex flex-col items-center gap-3 text-center">
           <img
-            src="/img1.png"
+            src="img1.png"
             alt="Logo Carnavales de Nogoyá"
             className="h-14 w-14 rounded-2xl border border-zinc-800 bg-zinc-950 object-cover shadow-lg shadow-amber-500/10"
           />
