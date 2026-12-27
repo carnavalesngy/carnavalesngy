@@ -10,6 +10,7 @@ import {
   LogOut,
   Shield,
 } from 'lucide-react';
+import logoCarnaval from '../assets/img1.png';
 
 interface NavbarProps {
   tab: string;
@@ -45,7 +46,7 @@ export function Navbar({ tab, setTab, usuario, isAdmin, onLogout }: NavbarProps)
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <div className="flex items-center gap-3">
           <img
-            src="img1.png"
+            src={logoCarnaval}
             alt="Logo Carnavales de Nogoyá"
             className="h-10 w-10 rounded-xl border border-zinc-800 bg-zinc-900 object-cover shadow-md shadow-amber-500/10"
           />

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Lock, User, LogIn, AlertCircle } from 'lucide-react';
 import { supabase } from '../lib/supabase';
+import logoCarnaval from '../assets/img1.png';
 
 interface LoginProps {
   onLogin: (user: { username: string; displayName: string; isAdmin: boolean }) => void;
@@ -48,7 +49,7 @@ export function Login({ onLogin }: LoginProps) {
       <div className="w-full max-w-sm space-y-6 rounded-2xl border border-zinc-800 bg-zinc-900/70 p-6 shadow-2xl">
         <div className="flex flex-col items-center gap-3 text-center">
           <img
-            src="img1.png"
+            src={logoCarnaval}
             alt="Logo Carnavales de Nogoyá"
             className="h-14 w-14 rounded-2xl border border-zinc-800 bg-zinc-950 object-cover shadow-lg shadow-amber-500/10"
           />
